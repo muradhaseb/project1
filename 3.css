@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f0f0f0;
+    font-family:Helvetica' Arial, sans-serif;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+header {
+    background: white;
+    border-bottom: 4px solid #e0e0e0;
+    padding: 20px 0;
+}
+
+.logo {
+    float: left;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+nav ul {
+    float: right;
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 8px 12px;
+    color: #444;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+nav a.active,
+nav a:hover {
+    background: #e64c3c;
+    color: white;
+}
+
+
+.hero img {
+    width: 100%;
+    display: block;
+}
+
+
+.orange-strip {
+    background: #e64c3c;
+    color: white;
+    padding: 30px 0;
+    font-size: 14px;
+}
+
+
+.features {
+    background: #333;
+    color: white;
+    padding: 60px 0;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+}
+
+.card {
+    text-align: center;
+}
+
+.icon {
+    width: 75px;
+    height: 75px;
+    background:#e64c3c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 34px;
+    margin: 0 auto 20px;
+}
+
+
+.cta {
+    text-align: center;
+    padding: 70px 20px;
+    background: white;
+}
+
+.cta h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: #333;
+}
+
+.cta p {
+    margin-bottom: 25px;
+    color: #777;
+}
+
+.cta button {
+    padding: 12px 28px;
+    background: #1abc9c;
+    color: white;
+    border: none;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cta button:hover {
+    background: #16a085;
+}
+
+.footer-content {
+    background: #333;
+    color: white;
+    padding: 50px 0;
+}
+
+.footer-content h3 {
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    color: #bbb;
+    font-size: 14px;
+}
+
+footer {
+    background: #1abc9c;
+    text-align: center;
+    padding: 25px;
+    color: white;
+}
+
+
+@media (max-width: 600px) {
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .logo, nav ul {
+        float: none;
+        text-align: center;
+        display: block;
+    }
+
+    nav ul li {
+        display:  block;
+        margin: 10px 0;
+    }
+}
+
